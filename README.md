@@ -15,7 +15,7 @@ Cartes de secours du jeu RoadToLiberty. Le jeu les lit seulement quand les servi
 | `<édition>_recherche` | communes, rues et lieux |
 | `<édition>_routes_X_Y` | réseau routier |
 
-**Zones disponibles :** autour de Ploërmel (Morbihan) pour l'essai. Les autres suivront.
+**Zones disponibles :** le Morbihan. Les autres départements suivront.
 
 ## Sources et licences
 
